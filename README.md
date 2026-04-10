@@ -1,16 +1,43 @@
-## Hi there 👋
+## 👋 Olá! Eu sou o Lucas Novaes Vieira
 
-<!--
-**novaes1998/novaes1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Backend Java focado em construção de APIs robustas, microsserviços e boas práticas de arquitetura.
 
-Here are some ideas to get you started:
+Atualmente evoluindo para nível pleno, com experiência em projetos reais utilizando Spring Boot, mensageria e testes automatizados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias e Ferramentas
+
+💻 Backend:
+- Java (8+)
+- Spring Boot
+- APIs REST
+- Microserviços
+
+🧪 Qualidade:
+- JUnit / Mockito
+- Testes de integração
+- TDD (em evolução)
+
+🗄️ Dados:
+- SQL / PostgreSQL
+- MongoDB
+
+⚙️ DevOps:
+- Docker / Docker Compose
+- CI/CD
+- Git
+
+📡 Integração:
+- Kafka / RabbitMQ
+
+## 🧠 Diferenciais
+
+- Experiência com sistemas em produção (troubleshooting e suporte)
+- Forte foco em qualidade e testes automatizados
+- Conhecimento em arquitetura limpa (Clean Architecture / SOLID)
+- Experiência com mensageria e sistemas distribuídos
+- Vivência internacional (Inglês avançado)
+
+- ## 📫 Contato
+
+- LinkedIn: https://linkedin.com/in/lucasnovaesvieira
+- Email: lucas.novaes1109@gmail.com
